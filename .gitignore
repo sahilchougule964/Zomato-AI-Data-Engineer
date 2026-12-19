@@ -1,0 +1,33 @@
+
+# Environment variables and secrets
+.env
+*.env
+!.env.example
+!.env.template
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Airflow logs
+airflow/logs/
+logs/
+
+# dbt generated files
+target/
+dbt_packages/
+logs/dbt.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
